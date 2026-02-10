@@ -54,3 +54,53 @@ The system follows a modular architecture:
 ---
 
 ## 📂 Project Structure
+├── app.py
+├── data.csv
+├── templates/
+│ └── index.html
+├── static/
+│ ├── css/
+│ └── js/
+
+
+---
+
+## 🧪 Prototype Evaluation
+### Performance Metrics
+- **Accuracy:** Dashboard readings matched simulated values
+- **Latency:** Real-time updates (<1 second)
+- **Stability:** System performed reliably across multiple test cycles
+
+---
+
+## 🔐 Security, Privacy & Trust
+### Identified Risks
+- Unencrypted MQTT communication
+- No dashboard authentication
+- Lack of input validation
+
+### Mitigation Strategies
+- Use MQTT over TLS
+- Implement dashboard authentication
+- Validate incoming sensor data
+
+---
+
+## 🚀 Future Enhancements
+- Deploy real ultrasonic sensors using ESP32
+- Add charts and data visualizations
+- Enable SMS/Email alerts for high fill levels
+- Integrate AI-based waste prediction models
+- Use encrypted databases instead of CSV
+
+---
+
+## ⚠️ Disclaimer
+This project is developed strictly for **educational and research purposes**. All simulations were conducted in a controlled environment. Unauthorized deployment or misuse of IoT systems is discouraged and may be illegal.
+
+---
+
+## 📚 References
+- *The Principles of Computer Security: CompTIA Security+ and Beyond*
+- https://sdgs.un.org/goals
+- https://www.hivemq.com/
